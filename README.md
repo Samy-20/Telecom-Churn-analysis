@@ -3,7 +3,7 @@
 > **Note:** This is a self-initiated portfolio project. The business scenario and stakeholder are fictional, and the data comes from a public dataset (IBM Telco Customer Churn on Kaggle).
 
 ![Dashboard Preview](Image/image_dashboard.png)
-*(Replace with a screenshot of your dashboard)*
+
 
 ---
 
@@ -154,9 +154,9 @@ telecom-churn-analysis/
 
 ## 14. About Me
 
-**[Your Name]**
+**Sahil Zagade**
 Aspiring Data Analyst | Completed the Deloitte and Cisco Data Analytics programs
 
-- LinkedIn: [your link]
-- GitHub: [your link]
-- Email: [your email]
+- LinkedIn: https://www.linkedin.com/in/sahilzagade20/
+- GitHub: https://github.com/Samy-20/
+- Email: sahilzagade20@gmail.com

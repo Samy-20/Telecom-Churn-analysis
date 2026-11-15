@@ -2,7 +2,7 @@
 
 > **Note:** This is a self-initiated portfolio project. The business scenario and stakeholder are fictional, and the data comes from a public dataset (IBM Telco Customer Churn on Kaggle).
 
-![Dashboard Preview](images/dashboard_preview.png)
+![Dashboard Preview](Image/image_dashboard.png)
 *(Replace with a screenshot of your dashboard)*
 
 ---

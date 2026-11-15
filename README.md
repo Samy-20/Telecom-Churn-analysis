@@ -81,18 +81,8 @@ ConnectPlus Telecom is losing customers at a rate the leadership team finds conc
 **Finding 5: Payment method matters**
 - Electronic check users show the highest churn at **45.29%**.
 
-## 8. Model Performance (Optional)
 
-| Metric | Score |
-|---|---|
-| Accuracy | [XX]% |
-| Precision | [XX]% |
-| Recall | [XX]% |
-| ROC-AUC | [XX] |
-
-**Top features driving churn:** [list the top 3-5 from your model]
-
-## 9. Recommendations
+## 8. Recommendations
 
 | # | Recommendation | Target segment | Expected impact |
 |---|---|---|---|
@@ -101,7 +91,7 @@ ConnectPlus Telecom is losing customers at a rate the leadership team finds conc
 | 3 | Bundle free Tech Support / Online Security for a trial period | Customers without add-ons | Improve satisfaction and stickiness |
 | 4 | Encourage auto-pay with a small incentive | Electronic check users | Reduce payment-related churn |
 
-## 10. Dashboard
+## 9. Dashboard
 
 The dashboard includes:
 - Overall churn rate and customer KPIs
@@ -110,7 +100,7 @@ The dashboard includes:
 
 **Link:** [Add your Power BI / Tableau Public link here]
 
-## 11. Repository Structure
+## 10. Repository Structure
 
 ```
 telecom-churn-analysis/
@@ -130,7 +120,7 @@ telecom-churn-analysis/
 └── README.md
 ```
 
-## 12. How to Run This Project
+## 11. How to Run This Project
 
 1. Clone the repository:
    ```bash
@@ -146,13 +136,13 @@ telecom-churn-analysis/
    jupyter notebook notebooks/churn_analysis.ipynb
    ```
 
-## 13. Limitations and Next Steps
+## 12. Limitations and Next Steps
 
 - The dataset is a snapshot, so it cannot show how churn changes over time.
 - Customer satisfaction and call-center data are not included.
 - **Next steps:** test additional models, add a customer lifetime value (CLV) analysis, and estimate the revenue impact of each recommendation.
 
-## 14. About Me
+## 13. About Me
 
 **Sahil Zagade**
 Aspiring Data Analyst | Completed the Deloitte and Cisco Data Analytics programs

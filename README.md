@@ -51,7 +51,7 @@ ConnectPlus Telecom is losing customers at a rate the leadership team finds conc
 1. **Data loading:** imported the CSV into Python and SQL
 2. **Data cleaning:**
    - Converted `TotalCharges` from text to numeric
-   - Handled [X] blank values (new customers with tenure = 0)
+   - Handled 11 blank values (new customers with tenure = 0)
    - Checked for duplicates and inconsistent categories
 3. **Exploratory analysis:** compared churn across all key variables
 4. **Segmentation:** grouped customers by tenure, contract, and charges
